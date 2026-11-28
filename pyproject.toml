@@ -1,0 +1,21 @@
+[tool.pytest.ini_options]
+addopts = "--cov-report term-missing --cov-branch --cov-report xml --cov-report term --cov=slurmmail -vv --strict-markers -rfE"
+minversion = "6.0"
+pythonpath = "src"
+testpaths = [
+    "tests/unit"
+]
+
+[tool.black]
+line-length = 120
+preview-string-processing = true
+
+[tool.pylint.messages_control]
+max-line-length = 120
+
+[tool.coverage.run]
+relative_files = true
+
+[tool.mypy]
+files = ["src", "tests/unit"]
+strict_optional = false

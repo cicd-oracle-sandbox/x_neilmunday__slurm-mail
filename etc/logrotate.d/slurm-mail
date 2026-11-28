@@ -1,0 +1,7 @@
+/var/log/slurm-mail/*.log
+{
+    missingok
+    weekly
+    compress
+    rotate 5
+}

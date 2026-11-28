@@ -1,0 +1,4 @@
+upstream: https://github.com/neilmunday/slurm-mail
+commit: bf9ff16c30a93d7047a7654f03668059783912c2
+license: GPL-3.0
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
